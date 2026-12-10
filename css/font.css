@@ -1,0 +1,20 @@
+/*
+  FONT
+  Reference: https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face
+*/
+
+@font-face {
+  font-family: "Avenir";
+  src: url("../fonts/Avenir-Roman.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir";
+  src: url("../fonts/Avenir-Black.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
