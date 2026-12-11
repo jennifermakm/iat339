@@ -7,10 +7,9 @@
     <!-- Title -->
     <title>Style Guide - Jennifer Ma</title>
     <meta name="description" content="Visual ethos and style guide for the portfolio of Jennifer Ma, a product designer and design strategist.">
-    <link id="icon" rel="icon" href="img/favicon.ico">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 
     <!-- Stylesheets -->
-    <link href="css/normalize.css" rel="stylesheet">
     <link href="css/font.css" rel="stylesheet">
     <link href="css/main.css" rel="stylesheet">
     <link href="css/animate.css" rel="stylesheet">
@@ -19,10 +18,10 @@
   <body>
     <header>
       <nav class="main-nav" aria-label="Main">
-        <a href="index.html" aria-label="Jennifer Ma, JKM* home"><img src="img/logo.svg" alt="" width="189" height="50"></a>
+        <a href="index.html" aria-label="Jennifer Ma, JKM* home"><img class="logo-img" src="img/logo.svg" alt="" width="189" height="50"></a>
         <a href="index.html">Home</a>
         <a href="index.html#work">Work</a>
-        <a href="index.html#bio">About</a>
+        <a href="index.html#about">About</a>
         <a href="index.html#contact">Contact</a>
       </nav>
     </header>
@@ -93,7 +92,7 @@
           <figcaption>The calculator on the City of Vancouver website.</figcaption>
         </figure>
         <figure>
-          <img src="img/affinitymap.png" alt="Affinity map of sticky-note groups from the nine interviews." loading="lazy">
+          <img src="img/affinity-map.png" alt="Affinity map of sticky-note groups from the nine interviews." loading="lazy">
           <figcaption>Affinity map of the nine interviews.</figcaption>
         </figure>
         <figure>
@@ -142,19 +141,18 @@
     <figcaption>3. Moments can be generated with templates.</figcaption>
   </figure>
   <figure>
-    <img src="img/timecapsule.gif" alt="The Time Capsule vault and six-month recap dashboard." loading="lazy">
-    <figcaption>4. Revist. Users can go into the the Time Capsule and see a six-month recap.</figcaption>
+    <img src="img/time-capsule.gif" alt="The Time Capsule vault and six-month recap dashboard." loading="lazy">
+    <figcaption>4. Revisit. Users can go into the Time Capsule and see a six-month recap.</figcaption>
   </figure>
 </div>
-    <figure class="poster-row">
+  <figure class="poster-row">
     <div class="posters">
-<img src="img/poster1.png" alt="Marketing poster of Spotify Moments" loading="lazy">
-<img src="img/poster2.png" alt="Marketing poster of Spotify Moments" loading="lazy">
-<img src="img/poster3.png" alt="Marketing poster of Spotify Moments" loading="lazy">
-<figcaption>My posters I designed for the interactive booth.</figcaption>
-  </figure> 
-  </div>
-        </div>
+      <img src="img/poster-1.png" alt="Spotify Moments marketing poster 1 of 3" loading="lazy">
+      <img src="img/poster-2.png" alt="Spotify Moments marketing poster 2 of 3" loading="lazy">
+      <img src="img/poster-3.png" alt="Spotify Moments marketing poster 3 of 3" loading="lazy">
+    </div>
+    <figcaption>My posters I designed for the interactive booth.</figcaption>
+  </figure>
       </article>
 
 
@@ -181,7 +179,7 @@
             <li class="swatch" style="background: #d9d9d9; color: #363636">
               <b>LIGHT GREY</b>
               <p>#D9D9D9: Cards &amp; Panels</p>
-              <code>--lightgrey</code>
+              <code>--light-grey</code>
             </li>
             <li class="swatch" style="background: #6e6e6e; color: #ffffff">
               <b>MUTE</b>
@@ -196,9 +194,9 @@
           </ul>
           <p class="label">SAMPLE CODE:</p>
           <code>color: var(--grey);
-background-color: var(--lightgrey);</code>
+background-color: var(--light-grey);</code>
           <p class="label">CSS SELECTOR:</p>
-          <code>root: --grey, --lightgrey, --mute, --white</code>
+          <code>:root: --grey, --light-grey, --mute, --white</code>
         </section>
 
         <!-- Font -->
@@ -305,9 +303,9 @@ input[type="submit"], input[type="reset"]</code>
 .main-nav a[aria-current="page"]</code>
 
           <h3>Links in Text</h3>
-        <p><a class="text-link" href="https://ca.linkedin.com/in/jennifermakm">Linkedin</a></p>
+        <p><a class="text-link" href="https://ca.linkedin.com/in/jennifermakm">LinkedIn</a></p>
           <p class="label">SAMPLE CODE:</p>
-          <code>&lt;a&gt; class="text-link" href="https://ca.linkedin.com/in/jennifermakm">Linkedin<&lt;/a&gt;</code>
+          <code>&lt;a class="text-link" href="https://ca.linkedin.com/in/jennifermakm"&gt;LinkedIn&lt;/a&gt;</code>
           <p class="label">CSS SELECTOR:</p>
           <code>.text-link
 .text-link:hover</code>
@@ -327,6 +325,7 @@ input[type="submit"], input[type="reset"]</code>
 
         <!-- Form -->
         <section id="form" class="section" aria-labelledby="form-title">
+          <h2 id="form-title">Form</h2>
           <h3>Text Input with Label</h3>
           <div class="element">
             <div class="field">
@@ -335,14 +334,14 @@ input[type="submit"], input[type="reset"]</code>
             </div>
             <div class="field">
               <label for="ex-email">Email</label>
-              <input type="email" id="ex-email" name="ex-email" autocomplete="email" aria-describedby="ex-email-hint"></span>
+              <input type="email" id="ex-email" name="ex-email" autocomplete="email">
             </div>
           </div>
           <p class="label">SAMPLE CODE:</p>
           <code>&lt;label for="name"&gt;Name&lt;/label&gt;
 &lt;input type="text" id="name" name="name" autocomplete="name"&gt;
 &lt;label for="email"&gt;Email&lt;/label&gt;
-&lt;input type="email" id="email" name="email" aria-describedby="email-hint"&gt;</code>
+&lt;input type="email" id="email" name="email" autocomplete="email"&gt;</code>
           <p class="label">CSS SELECTOR:</p>
           <code>label
 input[type="text"], input[type="email"], textarea
@@ -374,8 +373,8 @@ input[type="text"], input[type="email"], textarea
 input[type="radio"]</code>
 
           <h3>Form</h3>
-          <form action="mailto:jkm24@sfu.ca" method="post" enctype="text/plain" aria-labelledby="form-title">
-            <p>Let’s solve the next puzzle together - feel free to contact with me!</p>
+          <form action="mailto:jkm24@sfu.ca" method="post" enctype="text/plain" aria-label="Contact form example">
+            <p>Let’s solve the next puzzle together - feel free to contact me!</p>
             <div class="field">
               <label for="g-name">Name</label>
               <input type="text" id="g-name" name="name" autocomplete="name" required>
@@ -403,7 +402,7 @@ input[type="radio"]</code>
           </form>
           <p class="label">SAMPLE CODE:</p>
           <code>&lt;form action="mailto:jkm24@sfu.ca" method="post" enctype="text/plain" aria-labelledby="form-title"&gt;
-          &lt;p&gt;Let’s solve the next puzzle together - feel free to contact with me!&lt;/p&gt;
+          &lt;p&gt;Let’s solve the next puzzle together - feel free to contact me!&lt;/p&gt;
           &lt;div class="field"&gt;
             &lt;label for="g-name"&gt;Name&lt;/label&gt;
             &lt;input type="text" id="g-name" name="name" autocomplete="name" required&gt;
@@ -444,7 +443,7 @@ input[type="radio"]</code>
         <a href="style-guide.html" aria-current="page">Style Guide</a>
         <a href="citations.html">Citations</a>
         <a href="https://www.jennifermakm.com">Reference Portfolio</a>
-        <a href="https://github.com/jennifermakm/iat339.git">Repository</a>
+        <a href="https://github.com/jennifermakm/iat339">Repository</a>
       </nav>
     </footer>
 
