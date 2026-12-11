@@ -9,12 +9,15 @@
 :root {
   /* Main Colours */
   --grey: #363636;       /* text, buttons, logo */
-  --lightgrey: #d9d9d9;  /* cards, panels */
+  --light-grey: #d9d9d9;  /* cards, panels */
   --white: #ffffff;      /* background */
 
   /* Support Colours */
   --mist: #ececec;       /* quiet fills */
   --mute: #6e6e6e;       /* labels */
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* Font */
   --font: "Avenir", "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -42,8 +45,13 @@
 }
 
 html {
-  scroll-behavior: smooth;
   scroll-padding-top: 20px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
@@ -104,7 +112,7 @@ h3,
   line-height: 1.15;
 }
 
-h1 { font-size: 1.75rem; }
+h1 { font-size: 2.5rem; }
 h2 { font-size: 2rem; }
 h3 { font-size: 1.5rem; }
 
@@ -152,10 +160,6 @@ p {
   gap: var(--space-2);
   max-width: 1000px;
   padding: 80px 0 var(--space-5);
-}
-
-.hero h1 {
-  font-size: 2.5rem;
 }
 
 .hero .lead {
@@ -208,7 +212,8 @@ p {
 .main-nav a:hover,
 .main-nav a:active,
 .main-nav a:focus-visible,
-.main-nav a[aria-current="page"] {
+.main-nav a[aria-current="page"],
+.main-nav a[aria-current="true"] {
   font-weight: 700;
 }
 
@@ -266,7 +271,7 @@ p {
 }
 
 
-/* ========== 6. Buttons ==========
+/* ========== Buttons ==========
    Reference: W3Schools - CSS Buttons
               https://www.w3schools.com/css/css_buttons.asp
    Reference: MDN - CSS transitions
@@ -340,7 +345,7 @@ input[type="reset"]:active {
   flex-direction: column;
   height: 100%;
   text-decoration: none;
-  background-color: var(--lightgrey);
+  background-color: var(--light-grey);
   transition: transform 0.5s var(--ease);
 }
 
@@ -427,7 +432,7 @@ figure {
 
 figure img {
   width: 100%;
-  border: 1px solid var(--lightgrey);
+  border: 1px solid var(--light-grey);
 }
 
 figcaption {
@@ -483,7 +488,7 @@ form {
   gap: var(--space-2);
   max-width: 1000px;
   padding: var(--space-3);
-  border: 2px solid var(--lightgrey);
+  border: 2px solid var(--light-grey);
   background-color: var(--white);
 }
 
@@ -510,7 +515,7 @@ textarea {
   font-size: 1rem;
   color: var(--grey);
   background-color: var(--white);
-  border: 2px solid var(--lightgrey);
+  border: 2px solid var(--light-grey);
   border-radius: 0;
 }
 
@@ -520,7 +525,7 @@ textarea {
 }
 
 input[type="radio"] {
-  border: 2px solid var(--lightgrey);
+  border: 2px solid var(--light-grey);
   margin: 0 8px 0 0;
 }
 
@@ -554,6 +559,11 @@ input[type="radio"] {
   list-style: none;
 }
 
+.swatch code {
+  padding: 0;
+  background-color: transparent;
+}
+
 .swatch {
   display: flex;
   flex-direction: column;
@@ -561,7 +571,7 @@ input[type="radio"] {
   gap: 4px;
   min-height: 150px;
   padding: 14px;
-  border: 1px solid var(--lightgrey);
+  border: 1px solid var(--light-grey);
 }
 
 /* Font Examples */
@@ -571,7 +581,7 @@ input[type="radio"] {
   gap: var(--space-2);
   align-items: baseline;
   padding: 14px 0;
-  border-top: 1px solid var(--lightgrey);
+  border-top: 1px solid var(--light-grey);
 }
 
 .element {
@@ -593,7 +603,7 @@ footer {
   gap: var(--space-1) var(--space-2);
   padding: 60px 0 40px;
   font-size: 0.875rem;
-  border-top: 1px solid var(--lightgrey);
+  border-top: 1px solid var(--light-grey);
 }
 
 footer nav {
@@ -697,8 +707,7 @@ footer nav a[aria-current="page"] {
 
 /* Mobile */
 @media screen and (max-width: 767px) {
-  h1,
-  .hero h1 {
+  h1 {
     font-size: 2rem;
   }
 
@@ -754,5 +763,19 @@ footer nav a[aria-current="page"] {
 
   form {
     padding: var(--space-2);
+  }
+}
+
+
+/* Reduced Motion
+   Reference: MDN - prefers-reduced-motion
+   https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
   }
 }
