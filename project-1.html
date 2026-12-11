@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Title -->
-    <title>Jennifer Ma - Product Designer &amp; Design Strategist</title>
-    <meta name="description" content="Portfolio of Jennifer Ma, a product designer and design strategist.">
+    <title>Project 1 - Cooling System Calculator - Jennifer Ma</title>
+    <meta name="description" content="Process analysis of Cooling System Calculator by Jennifer Ma.">
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 
     <!-- Stylesheets -->
@@ -15,111 +15,80 @@
     <link href="css/animate.css" rel="stylesheet">
   </head>
 
-  <body id="top">
+    <body id="top">
 
-    <!-- Header & Main Navigation -->
     <header>
       <nav class="main-nav" aria-label="Main">
         <a href="index.html" aria-label="Jennifer Ma, JKM* home"><img class="logo-img" src="img/logo.svg" alt="" width="189" height="50"></a>
-        <a href="#top" aria-current="page">Home</a>
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html">Home</a>
+        <a href="index.html#work" aria-current="true">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </header>
 
     <main id="main">
-      <!-- Hero -->
-      <section class="hero" aria-labelledby="hero-title">
-        <p class="label rise">PRODUCT DESIGNER &amp; DESIGN STRATEGIST</p>
-        <h1 id="hero-title" class="rise" style="--i: 1">Jennifer Ma</h1>
-        <p class="lead rise" style="--i: 2">Look beneath the surface. I approach every project as a puzzle, solving pieces with intention and purpose.</p>
-        <div class="button-row rise" style="--i: 3">
-          <a class="button-nav button-fill" href="#work">SEE MY WORK</a>
-          <a class="button-nav" href="#contact">CONTACT</a>
+     <article id="project-1" class="analysis" aria-labelledby="project-1-title">
+        <h1 id="project-1-title">Cooling System Calculator - City of Vancouver</h1>
+        <dl class="meta">
+          <div><dt>PROJECT TYPE</dt><dd>Academic</dd></div>
+          <div><dt>TIMELINE</dt><dd>2 Weeks</dd></div>
+          <div><dt>TEAM</dt><dd>5 Designers</dd></div>
+          <div><dt>TOOLS</dt><dd>Figma</dd></div>
+          <div><dt>MY ROLE</dt><dd>UX Researcher</dd></div>
+          <div><dt>MY CONTRIBUTIONS</dt><dd>Interview Guide, Research Synthesis, Service Flow, Rebate Research</dd></div>
+        </dl>
+        <img src="img/case-1.png" alt="City of Vancouver Cooling Systems Calculator Case Study" width="1350" height="900">
+        <p class="label">BRIEF</p>
+        <p>In two weeks during an academic project, a team of five was asked how the City of Vancouver might help tenants prepare for extreme heat. Older rentals have no cooling requirement, so every summer people live with dangerous indoor temperatures.</p>
+       
+        <p class="label">TASK</p>
+        <p>As the UX researcher on the team, I wrote the interview guide around the decision we had to make rather than the topics we were curious about. We put nine interviews with tenants and landlords onto an affinity map. One pattern kept resurfacing: tenants can’t alter their units, and only landlords can retrofit.</p>
+         <figure>
+          <img src="img/affinity-map.png" alt="Affinity map of sticky-note groups from the nine interviews." loading="lazy">
+          <figcaption>Affinity map of the nine interviews.</figcaption>
+        </figure>
+        <p class="label">DECISIONS</p>
+        <p>Our first direction was a tenant tool, but the evidence moved us. People on both sides were reactive, acting only after a heat wave, and nothing pushed landlords to act. We rebuilt the project around the landlord.</p>
+        <p>Here's how it works:</p>
+        <div class="figure-row">
+        <figure>
+          <img src="img/letter.png" alt="A letter from the City of Vancouver that introduces the calculator to landlords." loading="lazy">
+          <figcaption>1. The City would send a letter regarding the cooling system calculator which opens the flow for engagement and so the numbers feel trustworthy.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/calculator.png" alt="The Cooling System Calculator, a form on the City of Vancouver website shown inside a laptop." loading="lazy">
+          <figcaption>2. The calculator on the City of Vancouver website.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/result.png" alt="Calculator results with the net price after rebates shown first and a tooltip explaining the rebate." loading="lazy">
+          <figcaption>3. The calculator generates the net cost after rebates.</figcaption>
+        </figure>
         </div>
-      </section>
+        <p>These decisions shaped the flow. We cut the form to five questions about the unit, with no financial details. We listed every cooling option net of rebates, side by side. And I researched the stacked rebates, worth up to $5,000, so the price people actually pay leads instead of sticker shock.</p>
+        <p class="label">CHALLENGES</p>
+        <p>My hardest moment was letting go of our first idea. We had planned the research around a tenant tool, and the interviews kept pointing away from it. I had to admit the people we were designing for couldn’t act on what we gave them. Then I had to make that case to the team while we were already halfway through two weeks.</p>
+        <p>The rebates were a challenge of their own. No single source showed how the programs stacked, so I pieced the full picture together from several of them. I had to be sure every number was right, because the design asked landlords to trust a price lower than the one they expected.</p>
+        <p class="label">REFLECTIONS</p>
+        <p>This project shows how I work: let research change my mind, start from the decision, and make the next step obvious for the person who holds the power to act. That habit carries into every product problem I take on, whether the audience is a landlord, a customer or a colleague.</p>
+  
+      </article>
+        
 
-      <!-- About -->
-      <section id="about" class="section" aria-labelledby="about-title">
-        <h2 id="about-title">About</h2>
-        <img src="img/profile.png" alt="Profile Photo of Jennifer Ma" width="400" height="600" loading="lazy">
-        <p>Hi, my name is Jennifer. I’m a Product Designer &amp; Design Strategist blending a background in Human Resources &amp; Marketing. Whether in design or in everyday life, I’ve always loved solving complex puzzles. I approach every project with clear intention and purpose, bridging the gap between user needs and business goals. When I’m off the clock, you’ll still find me working through creative puzzles: arranging compositions through Ikebana, styling my living space, or organizing my next trip cell by cell in Excel.</p>
-        <p class="takeaway label" style="max-width: 1000px">The asterisk in my logo works like it does in writing: it points to hidden information. My work is about finding the core need behind every user problem.</p>
-      </section>
-
-        <!-- Work -->
-      <section id="work" class="section section-wide" aria-labelledby="work-title">
-        <h2 id="work-title">Work</h2>
-         <ul class="card-grid">
-            <li>
-              <a class="card" href="project-1.html">
-                <img src="img/case-1.png" alt="City of Vancouver Cooling Systems Calculator Case Study" width="1350" height="900">
-                <div class="card-panel">
-                  <h3>Cooling System Calculator</h3>
-                  <p>An interactive tool for the City of Vancouver that frames building cooling upgrades as profitable investments by highlighting BC rebates and long-term property value.</p>
-                </div>
-              </a>
-            </li>
-            <li>
-              <a class="card" href="project-2.html">
-                <img src="img/case-2.png" alt="Spotify Moments Case Study" width="1350" height="900">
-                <div class="card-panel">
-                  <h3>Spotify Moments</h3>
-                  <p>A feature concept for Spotify that elevates passive music listening into a reflective experience, enabling users to anchor personal photos, journal notes, and visual artifacts to their favourite songs.</p>
-                </div>
-              </a>
-            </li>
-          </ul>
-      </section>
-
-      <!-- Contact -->
-      <section id="contact" class="section" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-          <p>Let’s solve the next puzzle together - feel free to contact me!</p>
-          <ul class="contact-links">
-          <li><a href="mailto:jkm24@sfu.ca">jkm24@sfu.ca</a></li>
-          <li><a href="https://ca.linkedin.com/in/jennifermakm">LinkedIn</a></li>
-          </ul>
-        <form action="mailto:jkm24@sfu.ca" method="post" enctype="text/plain" aria-labelledby="contact-title">
-          <div>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" autocomplete="name" required>
-          </div>
-          <div>
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-          </div>
-          <fieldset>
-            <legend>Topic</legend>
-            <div class="radio-row">
-              <label><input type="radio" name="topic" value="project" checked> Project</label>
-              <label><input type="radio" name="topic" value="role"> Role</label>
-              <label><input type="radio" name="topic" value="hello"> Saying Hello</label>
-            </div>
-          </fieldset>
-          <div>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
-          </div>
-          <div class="button-row">
-            <input type="submit" value="Send Message">
-            <input type="reset" value="Clear">
-          </div>
-        </form>
-      </section>
+      <nav class="pager" aria-label="Projects">
+        <a class="button-nav" href="index.html#work">BACK TO WORK</a>
+        <a class="button-nav" href="project-2.html">NEXT: SPOTIFY MOMENTS</a>
+      </nav>
     </main>
 
-    <!-- Footer -->
     <footer>
       <p>&copy; 2026 Jennifer Ma</p>
       <nav aria-label="Footer">
-        <a href="index.html" aria-current="page">Portfolio</a>
+        <a href="index.html">Portfolio</a>
         <a href="style-guide.html">Style Guide</a>
         <a href="citations.html">Citations</a>
         <a href="https://www.jennifermakm.com">Reference Portfolio</a>
         <a href="https://github.com/jennifermakm/iat339">Repository</a>
-        
       </nav>
     </footer>
   </body>
